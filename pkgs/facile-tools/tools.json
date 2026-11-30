@@ -115,19 +115,19 @@
     }
   },
   "clap": {
-    "version": "0.2.3",
+    "version": "0.3.1",
     "repo": "FacileStudio/Clap",
     "bins": [
       "clap"
     ],
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/FacileStudio/Clap/releases/download/v0.2.3/clap_0.2.3_linux_amd64.tar.gz",
-        "hash": "sha256-MMbvy2tPZBT54GTmguzRI9oMHnlfkcH0wi4F7T8C0+0="
+        "url": "https://github.com/FacileStudio/Clap/releases/download/v0.3.1/clap_0.3.1_linux_amd64.tar.gz",
+        "hash": "sha256-Env78FaH00wWpgL1KPyLtTCK3GeZME8HefLUNOAZkWU="
       },
       "aarch64-linux": {
-        "url": "https://github.com/FacileStudio/Clap/releases/download/v0.2.3/clap_0.2.3_linux_arm64.tar.gz",
-        "hash": "sha256-TMImlfy7vQ2eeq0qSir9sM0Q0xzBuJFk9m5IOJBd+tI="
+        "url": "https://github.com/FacileStudio/Clap/releases/download/v0.3.1/clap_0.3.1_linux_arm64.tar.gz",
+        "hash": "sha256-NzNu9izbc6DhwYQY12ZVRgj5PubJBHOtFbnabk2SA/E="
       }
     }
   },
@@ -149,19 +149,19 @@
     }
   },
   "diapo": {
-    "version": "0.3.1",
+    "version": "0.4.1",
     "repo": "FacileStudio/Diapo",
     "bins": [
       "diapo"
     ],
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/FacileStudio/Diapo/releases/download/v0.3.1/diapo_0.3.1_linux_amd64.tar.gz",
-        "hash": "sha256-1VVGsdOF4Uku10qhNxlr+xvW/KR8Up0niY1kXaqOvYo="
+        "url": "https://github.com/FacileStudio/Diapo/releases/download/v0.4.1/diapo_0.4.1_linux_amd64.tar.gz",
+        "hash": "sha256-MG6ATtrr6F3Zsokh9E0h17OurUYIK24FX/6UitfV8D0="
       },
       "aarch64-linux": {
-        "url": "https://github.com/FacileStudio/Diapo/releases/download/v0.3.1/diapo_0.3.1_linux_arm64.tar.gz",
-        "hash": "sha256-lnbosm9u6t/+JtjPLuxRzyHLOPP3/T6YDkjxkswkG9A="
+        "url": "https://github.com/FacileStudio/Diapo/releases/download/v0.4.1/diapo_0.4.1_linux_arm64.tar.gz",
+        "hash": "sha256-G2e6fePPzUl3/XezgxDkFNPcE7bCkzHDJJlpE65OXSE="
       }
     }
   },
@@ -234,32 +234,32 @@
     }
   },
   "fusible": {
-    "version": "2.5.4",
+    "version": "2.5.5",
     "repo": "FacileStudio/Fusible",
     "bins": [
       "fusible"
     ],
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/FacileStudio/Fusible/releases/download/v2.5.4/fusible_2.5.4_linux_amd64.tar.gz",
-        "hash": "sha256-tDDRoToX8B3JIacPZSd9f9Rbil+0gfBIth5KumanZhY="
+        "url": "https://github.com/FacileStudio/Fusible/releases/download/v2.5.5/fusible_2.5.5_linux_amd64.tar.gz",
+        "hash": "sha256-bIi+O95y4MpmcUursyulU/b8adWXY/K7OYv3bJw15ws="
       }
     }
   },
   "gare": {
-    "version": "0.18.0",
+    "version": "0.18.1",
     "repo": "FacileStudio/gare",
     "bins": [
       "gare"
     ],
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/FacileStudio/gare/releases/download/v0.18.0/gare_0.18.0_linux_amd64.tar.gz",
-        "hash": "sha256-Upk2F7iVaQqIR7mRLWTrFfIXT34nowD9Hssjqfh6f+8="
+        "url": "https://github.com/FacileStudio/gare/releases/download/v0.18.1/gare_0.18.1_linux_amd64.tar.gz",
+        "hash": "sha256-F8dJBFWaqVh88R1TlEUpanGbKO/K+MoIbOCCHYhzfR8="
       },
       "aarch64-linux": {
-        "url": "https://github.com/FacileStudio/gare/releases/download/v0.18.0/gare_0.18.0_linux_arm64.tar.gz",
-        "hash": "sha256-NTJTVHEWuH4O247vf6+/DH0F/bG60cb4CX//XYZNdZQ="
+        "url": "https://github.com/FacileStudio/gare/releases/download/v0.18.1/gare_0.18.1_linux_arm64.tar.gz",
+        "hash": "sha256-iiwPNeLEjuPIeYR6v3bg7nHLYd1q72nZF50C4OpG8LI="
       }
     }
   },
